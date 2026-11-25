@@ -6,8 +6,8 @@ home: https://gia.devmem.ru
 sources:
   - https://git.devmem.ru/projects/gia-api
   - https://git.devmem.ru/projects/gia-front
-version: 0.7.27
-appVersion: "70fe1cd-k8s"
+version: 0.7.28
+appVersion: "38db4bc-k8s"
 maintainers:
   - name: Ilya Pavlov
     email: piv@devmem.ru
